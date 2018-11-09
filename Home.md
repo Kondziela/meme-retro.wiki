@@ -1,1 +1,1 @@
-Welcome to the meme-retro wiki!
+https://github.com/funretro/distributed
